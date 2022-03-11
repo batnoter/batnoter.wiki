@@ -35,3 +35,8 @@ go install github.com/spf13/cobra-cli@latest
 ```
 cobra-cli init .
 ```
+- Add more commands(i.e. serve) with cobra-cli
+```
+cobra-cli add serve
+```
+
