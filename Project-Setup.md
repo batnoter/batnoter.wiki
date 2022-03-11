@@ -1,3 +1,11 @@
+- Install go with brew
+```
+brew install go
+```
+- Set the go bin path in `$HOME/.zshrc`
+```
+export PATH=$PATH:$(go env GOPATH)/bin
+```
 - Create a new repo
 - Init the go module
 ```
@@ -18,4 +26,12 @@ go install github.com/golang/mock/mockgen@v1.6.0
 - Add [cobra](https://github.com/spf13/cobra)
 ```
 go get -u github.com/spf13/cobra@latest
+```
+- Install cobra-cli
+```
+go install github.com/spf13/cobra-cli@latest
+```
+- Init app with cobra-cli
+```
+cobra-cli init .
 ```
