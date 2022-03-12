@@ -59,3 +59,7 @@ go get gorm.io/gorm
 ```
 gorm.io/driver/postgres
 ```
+- Add errors
+```
+github.com/pkg/errors
+```
