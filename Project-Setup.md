@@ -43,4 +43,7 @@ go get -u github.com/sirupsen/logrus
 ```
 go install github.com/golang/mock/mockgen@v1.6.0
 ```
-
+- Add ozzo-validation
+```
+github.com/go-ozzo/ozzo-validation
+```
