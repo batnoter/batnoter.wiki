@@ -49,5 +49,5 @@ go get github.com/stretchr/testify
 ```
 - Add gomock
 ```
-go install github.com/golang/mock/mockgen
+go install github.com/golang/mock/mockgen@v1.6.0
 ```
