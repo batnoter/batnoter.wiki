@@ -51,3 +51,11 @@ go get github.com/stretchr/testify
 ```
 go install github.com/golang/mock/mockgen@v1.6.0
 ```
+- Add gorm
+```
+go get gorm.io/gorm
+```
+- Add gorm postgres driver
+```
+gorm.io/driver/postgres
+```
