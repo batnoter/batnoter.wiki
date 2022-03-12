@@ -39,11 +39,15 @@ go get github.com/gin-gonic/gin
 ```
 go get -u github.com/sirupsen/logrus
 ```
-- Add gomock
-```
-go install github.com/golang/mock/mockgen@v1.6.0
-```
 - Add ozzo-validation
 ```
 github.com/go-ozzo/ozzo-validation
+```
+- Add testify assert
+```
+go get github.com/stretchr/testify
+```
+- Add gomock
+```
+go install github.com/golang/mock/mockgen
 ```
