@@ -6,6 +6,14 @@ brew install go
 ```
 export PATH=$PATH:$(go env GOPATH)/bin
 ```
+- Install delve for debugging
+```
+go install github.com/go-delve/delve/cmd/dlv@v1.7.3
+```
+- Install vscode
+```
+brew install --cask visual-studio-code
+```
 - Create a new repo
 - Init the go module
 ```
