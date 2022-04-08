@@ -14,3 +14,7 @@ The workflow makes use of [https://github.com/Azure/k8s-create-secret](https://g
 * Creating secrets of type `generic` or `kubernetes.io/dockerconfigjson` is easy. If you already have the secret in k8s then just run this command - `kubectl get secret <SECRET_NAME> -o jsonpath='{.data}' -n <NAMESPACE>` then copy the output to the secret value inside that specific environment secret on github. Then provide this secret to `k8s-create-secret` action as a value of `data` attribute.
 
 **NOTE:** For `kubernetes.io/dockerconfigjson` type secret make sure you specify the type attribute as `kubernetes.io/dockerconfigjson` and not `generic`
+
+### Using a new k8s cluster for deployment
+* Make sure that you have updated the value of `KUBECONFIG` environment secret with the kubeconfig of newly created cluster.
+* After the first deployment on new cluster, update the domain's `A` record to point to the newly created load balancer.
