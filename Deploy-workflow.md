@@ -11,5 +11,4 @@ The action requires the `kubeconfig` property set with the string value of k8s c
 Since the deploy job makes use of environments. We can create the secrets inside the environment settings. Following steps will help you setup the secrets required for deployment.
 The workflow makes use of [https://github.com/Azure/k8s-create-secret](https://github.com/Azure/k8s-create-secret) action.
 * Go to `Repo Settings > Environments > Production`
-* First - setup the `regcred` secret to allow pulling docker images from github registry. Click on `Add Secret` button under `Environment Secrets` section. Set the name as `REGCRED_SECRET` and value should be copied from your docker config file present inside `~/.docer/config.json`
 * Creating other generic secrets is easy. If you already have the secret in k8s then just run this command - `kubectl get secret <SECRET_NAME> -o jsonpath='{.data}' -n <NAMESPACE>` then copy the output to the secret value inside that specific environment secret on github.
