@@ -23,3 +23,4 @@ delete from gitnoter.default_repos where user_id = (select id from gitnoter.user
 ```
 * Revoke the gitnoter application if present in the github account. [https://github.com/settings/applications](https://github.com/settings/applications)
 * Use guest account in chrome when recording demo.
+* Login to github account already to avoid typing github credentials in the demo.
