@@ -21,3 +21,4 @@ make addmigration file=create_notes_table
 ```
 delete from gitnoter.default_repos where user_id = (select id from gitnoter.users where email = '<EMAIL>');
 ```
+* Revoke the gitnoter application if present in the github account. [https://github.com/settings/applications](https://github.com/settings/applications)
