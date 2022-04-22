@@ -1,1 +1,1 @@
-Welcome to the quicknoter wiki!
+Welcome to the GitNoter wiki!
