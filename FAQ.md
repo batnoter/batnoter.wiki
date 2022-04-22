@@ -1,3 +1,8 @@
+#### How do I create a note inside a directory?
+When creating a note, simply type directory name in the path input. The path input has autosuggestion feature that shows pre-existing directories on click. You can type a different one if you want.
+
+The other way is to use the plus icon on the directory shown in the sidebar. The plus icon is shown on hover. When clicked you will be navigated to editor with the path input pre-populated with the requested directory. 
+
 #### At what level the folder nesting is allowed?
 There is no limit on nesting level, but too much deep nesting is bad when is comes to exploring notes. So it is recommended to not go beyond 3 levels of folder nesting.
 
