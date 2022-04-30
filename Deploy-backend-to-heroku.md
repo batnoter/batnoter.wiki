@@ -8,6 +8,11 @@ brew install heroku/brew/heroku
 heroku login
 ```
 
+#### Create heroku app
+```
+heroku create example
+```
+
 #### Set heroku remote origin
 ```
 heroku git:remote -a gitnoter-staging
