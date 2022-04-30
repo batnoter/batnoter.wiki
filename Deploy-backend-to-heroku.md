@@ -27,3 +27,19 @@ heroku config:set GOVERSION=1.17
 ```
 git subtree push --prefix sub-folder heroku main
 ```
+
+#### Add Procfile to pass arguments to application
+```
+cd ..
+heroku git:clone -a gitnoter-staging 
+cd gitnoter-staging
+```
+Create a file named `Procfile` with below content
+```
+web: bin/gitnoter serve
+```
+Push the changes
+```
+git commit -am "Add Procfile"
+git push heroku master
+```
