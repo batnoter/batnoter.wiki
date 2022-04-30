@@ -40,6 +40,7 @@ web: bin/gitnoter serve
 ```
 Push the changes
 ```
-git commit -am "Add Procfile"
+git add Procfile
+git commit -m "Add Procfile"
 git push heroku master
 ```
