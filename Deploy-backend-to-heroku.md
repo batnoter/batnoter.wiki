@@ -10,7 +10,7 @@ heroku login
 
 #### Create heroku app
 ```
-heroku create example
+heroku create gitnoter-staging
 ```
 
 #### Set heroku remote origin
