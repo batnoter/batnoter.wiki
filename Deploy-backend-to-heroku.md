@@ -65,7 +65,7 @@ Heroku initialises `PORT` env variable with the port that needs to be used with 
 
 Create the `.profile` file with below content
 ```
-export HTTPSERVER_PORT=PORT
+export HTTPSERVER_PORT=$PORT
 ```
 
 Push the changes
