@@ -32,7 +32,7 @@ heroku config:set DATABASE_DEBUG='true'
 heroku config:set HTTPSERVER_DEBUG='true'
 heroku config:set OAUTH2_GITHUB_CLIENTID='<github_client_id>'
 heroku config:set OAUTH2_GITHUB_CLIENTSECRET='<github_client_secret>'
-heroku config:set OAUTH2_GITHUB_REDIRECTURL='http://localhost:3000/api/v1/oauth2/github/callback' \ 
+heroku config:set OAUTH2_GITHUB_REDIRECTURL='http://localhost:3000/api/v1/oauth2/github/callback'
 ```
 **NOTE:** Replace the sample values with the actual values before executing the above commands
 
