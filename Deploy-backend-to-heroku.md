@@ -42,5 +42,5 @@ Push the changes
 ```
 git add Procfile
 git commit -m "Add Procfile"
-git push heroku master
+git push heroku main
 ```
