@@ -41,19 +41,36 @@ heroku config:set OAUTH2_GITHUB_REDIRECTURL='http://localhost:3000/api/v1/oauth2
 git subtree push --prefix sub-folder heroku main
 ```
 
-#### Add Procfile to pass arguments to application
+#### Add `Procfile` to pass arguments to application
 ```
 cd ..
 heroku git:clone -a gitnoter-staging 
 cd gitnoter-staging
 ```
+
 Create a file named `Procfile` with below content
 ```
 web: bin/gitnoter serve
 ```
+
 Push the changes
 ```
 git add Procfile
 git commit -m "Add Procfile"
+git push heroku main
+```
+
+#### Add `.profile` file for binding heroku port to application
+Heroku initialises `PORT` env variable with the port that needs to be used with the app. We can not use our own ports. The problem here is we do not read port from `PORT` env variable instead we user `HTTPSERVER_PORT` env variable. The solution is to use `.profile` file which is sourced after the app’s config vars.
+
+Create the `.profile` file with below content
+```
+export HTTPSERVER_PORT=PORT
+```
+
+Push the changes
+```
+git add .profile
+git commit -m "Add .profile"
 git push heroku main
 ```
