@@ -1,0 +1,14 @@
+#### Set heroku remote origin
+```
+heroku git:remote -a gitnoter-staging
+```
+
+#### Set env variables
+```
+heroku config:set GOVERSION=1.17
+```
+
+#### Push backend to heroku
+```
+git subtree push --prefix sub-folder heroku main
+```
