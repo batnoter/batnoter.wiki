@@ -1,6 +1,6 @@
 ## Setup DNS Records
 - Go to your domain registrar and configure the DNS records as below
-  ![image](https://user-images.githubusercontent.com/7036736/170825256-cc3894a7-9303-4cbc-9c2d-8bcadf36a4d7.png)
+  ![image](https://user-images.githubusercontent.com/7036736/170825926-b420c09b-1fff-419c-9783-bdfd14d31daf.png)
 
 ## Reference Links
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain
