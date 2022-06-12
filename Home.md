@@ -1,1 +1,1 @@
-Welcome to the GitNoter wiki!
+Welcome to the BatNoter wiki!
