@@ -10,12 +10,12 @@ heroku login
 
 #### Create heroku app
 ```
-heroku create gitnoter-staging
+heroku create batnoter-staging
 ```
 
 #### Set heroku remote origin
 ```
-heroku git:remote -a gitnoter-staging
+heroku git:remote -a batnoter-staging
 ```
 
 #### Set env variables
@@ -44,13 +44,13 @@ git subtree push --prefix sub-folder heroku main
 #### Add `Procfile` to pass arguments to application
 ```
 cd ..
-heroku git:clone -a gitnoter-staging 
-cd gitnoter-staging
+heroku git:clone -a batnoter-staging 
+cd batnoter-staging
 ```
 
 Create a file named `Procfile` with below content
 ```
-web: bin/gitnoter serve
+web: bin/batnoter serve
 ```
 
 Push the changes
